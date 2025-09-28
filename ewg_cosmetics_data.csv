@@ -1,0 +1,8 @@
+Main_Ingredient,name_EWG,hazard_score,Cancer,Allergies & Immunotoxicity,Developmental and Reproductive Toxicity,Use Restrictions
+Retinol,Retinol (Vitamin A),9,LOW_MODERATE,LOW,HIGH,HIGH
+Shea Butter,Peg 50 Shea Butter,2,LOW,LOW,LOW,LOW
+Aloe Vera,Aloe Barbadensis (Aloe Vera),1,LOW,LOW,LOW,LOW
+Glycerin,Glycerin,2,LOW,LOW,LOW,MODERATE
+Hyaluronic Acid,Hyaluronic Acid,1,LOW,LOW,LOW,LOW
+Vitamin C,Vitamin C Ester,1,LOW,LOW,LOW,LOW
+Salicylic Acid,Salicylic Acid,6,LOW,LOW,LOW,HIGH
